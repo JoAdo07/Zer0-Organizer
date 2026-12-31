@@ -1,4 +1,8 @@
 # Zer0-Organizer
+
+<img width="1024" height="1024" alt="spam rompicoglioni" src="https://github.com/user-attachments/assets/40ad0801-d480-4cb3-8777-0374a09c353b" />
+
+
 Organizing files of a company as not to get messy and making everyone stressful/ragebaiting.
 
 - Rename: add prefix/suffix, date-stamp, sequential numbers
