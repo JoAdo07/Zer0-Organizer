@@ -1,4 +1,4 @@
-# Zer0-Organizer
+# Zer0
 
 <img width="1024" height="1024" alt="spam rompicoglioni" src="https://github.com/user-attachments/assets/40ad0801-d480-4cb3-8777-0374a09c353b" />
 
